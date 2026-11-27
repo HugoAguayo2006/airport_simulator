@@ -1,0 +1,8 @@
+# Ejecutable generado al compilar airport_simulator.cpp
+/airport_simulator
+
+# Archivos de compilacion de C++
+*.o
+*.obj
+*.exe
+*.dSYM/
